@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Enquadra: sítios para fotografar no Porto</title>
+<meta name="description" content="Um mapa com 51 sítios do Porto de onde saíram boas fotos. Para Android, iPhone e web.">
+<meta name="theme-color" content="#1D4E9C">
+<meta property="og:title" content="Enquadra">
+<meta property="og:description" content="Um mapa com 51 sítios do Porto de onde saíram boas fotos.">
+<meta property="og:image" content="https://zepinto.github.io/enquadra/img/serra-do-pilar.jpg">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<style>
+:root{--blue:#1d4e9c;--deep:#143a78;--sun:#f5b82e;--ink:#16233b;--soft:#51607a}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:#fff;font:400 18px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:1080px;margin:auto;padding-inline:24px}
+a{color:var(--blue)}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+h1,h2{line-height:1.12;margin:0;text-wrap:balance}
+h1{font-size:clamp(38px,6vw,64px);font-weight:750;letter-spacing:-.02em}
+h2{font-size:clamp(26px,3vw,34px);font-weight:700;margin-bottom:.5em}
+p{margin:0 0 1em;max-width:60ch}
+.top{background:var(--blue);color:#fff;overflow:hidden}
+.top .wrap{display:grid;grid-template-columns:1.2fr 1fr;gap:48px;align-items:start;padding-top:72px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:650;font-size:20px;margin-bottom:36px}
+.brand img{width:44px;height:44px}
+.top p{font-size:20px;margin:22px 0 30px}
+.top small{display:block;margin-top:16px;font-size:16px;color:#d9e5f8}
+.get{display:inline-block;background:var(--sun);color:#1b1500;font-weight:650;text-decoration:none;padding:14px 26px;border-radius:10px;margin:0 10px 10px 0}
+.get:hover{background:#ffc94d}
+.alt{display:inline-block;color:#fff;border:2px solid #ffffff99;font-weight:600;text-decoration:none;padding:12px 22px;border-radius:10px}
+.alt:hover{background:var(--deep)}
+.phone{width:min(100%,320px);height:520px;justify-self:center;border:9px solid #0c1f40;border-bottom:0;border-radius:36px 36px 0 0;overflow:hidden;background:#0c1f40}
+.phone img{display:block;width:100%}
+section{padding-block:72px}
+.photos{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+figure{margin:0}
+figure img{display:block;width:100%;height:auto;border-radius:10px}
+figcaption{font-size:15px;color:var(--soft);padding-top:6px;line-height:1.35}
+.install{background:#eef3fb}
+.install .wrap{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+ol{padding-left:1.2em;margin:0 0 1em}
+li{margin-bottom:.4em}
+footer{padding:36px 0 60px;font-size:16px;color:var(--soft)}
+@media(max-width:760px){.top .wrap,.install .wrap{grid-template-columns:1fr}.top .wrap{padding-top:40px}.phone{height:430px}.photos{grid-template-columns:1fr 1fr}section{padding-block:52px}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<div>
+<div class="brand"><img src="img/icon.svg" alt="">Enquadra</div>
+<h1>De onde se tira aquela foto do Porto</h1>
+<p>Um mapa com 51 sítios de onde saíram boas fotos. Vês a posição da câmara, para onde apontava e a que horas há boa luz.</p>
+<a class="get" href="https://github.com/zepinto/enquadra/releases/download/v0.1.0/Enquadra-0.1.0.apk">Descarregar para Android</a>
+<a class="alt" href="app/">Abrir no iPhone ou no computador</a>
+<small>Versão de teste 0.1.0, grátis e sem conta. O APK tem @@SIZE@@ MB.</small>
+</div>
+<div class="phone"><img src="img/mapa.jpg" width="540" height="1200" alt="O mapa da app, com fotos redondas nos sítios onde foram tiradas"></div>
+</div></header>
+
+<section><div class="wrap">
+<h2>Alguns dos sítios</h2>
+<div class="photos">
+<figure><img src="img/sao-bento.jpg" width="720" height="540" loading="lazy" alt="Átrio da Estação de São Bento"><figcaption>Átrio da Estação de São Bento. Foto: <a href="https://commons.wikimedia.org/?curid=204072704">Kent Wang</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></figcaption></figure>
+<figure><img src="img/serra-do-pilar.jpg" width="720" height="540" loading="lazy" alt="Mosteiro da Serra do Pilar iluminado"><figcaption>Mosteiro da Serra do Pilar iluminado. Foto: <a href="https://commons.wikimedia.org/?curid=123969783">Krzysztof Golik</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></figcaption></figure>
+<figure><img src="img/capela-das-almas.jpg" width="720" height="540" loading="lazy" alt="Capela das Almas"><figcaption>Capela das Almas. Foto: <a href="https://commons.wikimedia.org/?curid=87559168">Krzysztof Golik</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></figcaption></figure>
+<figure><img src="img/rabelos-ponte.jpg" width="720" height="540" loading="lazy" alt="Rabelos e a Ponte Luís I"><figcaption>Rabelos e a Ponte Luís I. Foto: <a href="https://commons.wikimedia.org/?curid=204251272">Kent Wang</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></figcaption></figure>
+<figure><img src="img/escultura-aberta.jpg" width="720" height="540" loading="lazy" alt="Escultura Aberta, de Álvaro Siza"><figcaption>Escultura Aberta, de Álvaro Siza. Foto: <a href="https://commons.wikimedia.org/?curid=203706210">Kent Wang</a>, <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></figcaption></figure>
+<figure><img src="img/pergola-da-foz.jpg" width="720" height="540" loading="lazy" alt="Pérgola da Foz"><figcaption>Pérgola da Foz. Foto: <a href="https://commons.wikimedia.org/?curid=126316433">miketnorton</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></figcaption></figure>
+</div>
+</div></section>
+
+<section class="install"><div class="wrap">
+<div>
+<h2>Instalar no Android</h2>
+<ol>
+<li>Descarrega o APK no telefone e abre-o.</li>
+<li>Se o Android pedir, autoriza o browser a instalar apps.</li>
+<li>Confirma a instalação. É preciso Android 7 ou mais recente.</li>
+</ol>
+</div>
+<div>
+<h2>Usar no iPhone</h2>
+<ol>
+<li>Abre a <a href="app/">versão web</a> no Safari.</li>
+<li>Toca em Partilhar e depois em «Adicionar ao ecrã principal».</li>
+</ol>
+<p>A app nativa também é compilada em cada versão, mas ainda sem assinatura da Apple. O ficheiro está na <a href="https://github.com/zepinto/enquadra/releases/tag/v0.1.0">página da versão</a>, para quem a souber assinar.</p>
+</div>
+</div></section>
+
+<footer><div class="wrap">
+<p>As fotos são da Wikimedia Commons, foram reduzidas e cortadas nesta página, e cada uma mantém a licença do seu autor: <a href="https://github.com/zepinto/enquadra/blob/main/CREDITOS.md">lista completa</a>. O mapa é © dos contribuidores do <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>.</p>
+<p><a href="https://github.com/zepinto/enquadra">Código no GitHub</a></p>
+</div></footer>
+</body>
+</html>

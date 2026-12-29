@@ -1,0 +1,1029 @@
+{
+ "id": "porto",
+ "name": "Porto",
+ "lat": 41.1425,
+ "lon": -8.6165,
+ "zoom": 14.2,
+ "spots": [
+  {
+   "id": "jardim-do-morro",
+   "name": "Ponte Luís I do Jardim do Morro",
+   "area": "Gaia",
+   "category": "Miradouros",
+   "lat": 41.138017,
+   "lon": -8.609641,
+   "heading": 355,
+   "light": "Manhã a meio do dia",
+   "description": "A ponte de ferro em diagonal, com o rio e o casario do Porto por trás.",
+   "tip": "Usa a ponte como linha que entra pelo canto da imagem.",
+   "photo": {
+    "file": "assets/photos/porto/jardim-do-morro.jpg",
+    "author": "Krzysztof Golik",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/?curid=88481103",
+    "date": "2020-02-23"
+   }
+  },
+  {
+   "id": "ribeira-tabuleiro",
+   "name": "Ribeira do tabuleiro superior",
+   "area": "Ponte Luís I",
+   "category": "Rio e pontes",
+   "lat": 41.139404,
+   "lon": -8.609323,
+   "heading": 300,
+   "light": "Manhã",
+   "description": "A curva do rio e as casas da Ribeira vistas do cimo da ponte.",
+   "tip": "Espera por um barco a meio do rio para dar escala. Atenção ao metro, que passa no tabuleiro.",
+   "photo": {
+    "file": "assets/photos/porto/ribeira-tabuleiro.jpg",
+    "author": "Krzysztof Golik",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/?curid=88428332",
+    "date": "2020-02-23"
+   }
+  },
+  {
+   "id": "ribeira-a-pique",
+   "name": "Cais da Ribeira visto de cima",
+   "area": "Ponte Luís I",
+   "category": "Rio e pontes",
+   "lat": 41.14054,
+   "lon": -8.609667,
+   "heading": 265,
+   "light": "Manhã",
+   "description": "Telhados, esplanadas e barcos quase a pique, com o cais a dividir a imagem.",
+   "tip": "Fotografa na vertical e deixa o cais fazer a diagonal.",
+   "photo": {
+    "file": "assets/photos/porto/ribeira-a-pique.jpg",
+    "author": "Krzysztof Golik",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/?curid=88428333",
+    "date": "2020-02-23"
+   }
+  },
+  {
+   "id": "guindais",
+   "name": "Telhados dos Guindais",
+   "area": "Ponte Luís I",
+   "category": "Miradouros",
+   "lat": 41.140552,
+   "lon": -8.60956,
+   "heading": 45,
+   "light": "Tarde",
+   "description": "Os telhados cor de laranja em socalcos, com a marginal em baixo.",
+   "tip": "Uma teleobjetiva curta comprime os telhados e tira o céu.",
+   "photo": {
+    "file": "assets/photos/porto/guindais.jpg",
+    "author": "Krzysztof Golik",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/?curid=88428338",
+    "date": "2020-02-23"
+   }
+  },
+  {
+   "id": "douro-montante",
+   "name": "O Douro para montante",
+   "area": "Ponte Luís I",
+   "category": "Rio e pontes",
+   "lat": 41.140575,
+   "lon": -8.609586,
+   "heading": 88,
+   "light": "Tarde",
+   "description": "O rio entre escarpas, com a Ponte do Infante ao fundo.",
+   "tip": "O lado da ponte virado a nascente tem menos gente a fotografar.",
+   "photo": {
+    "file": "assets/photos/porto/douro-montante.jpg",
+    "author": "Krzysztof Golik",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/?curid=88413680",
+    "date": "2020-02-23"
+   }
+  },
+  {
+   "id": "serra-do-pilar",
+   "name": "Mosteiro da Serra do Pilar iluminado",
+   "area": "Ponte Luís I",
+   "category": "Rio e pontes",
+   "lat": 41.140563,
+   "lon": -8.611764,
+   "heading": 145,
+   "light": "Antes do nascer do sol",
+   "description": "O mosteiro redondo com as luzes acesas contra o céu cor de laranja.",
+   "tip": "Chega meia hora antes do nascer do sol e leva tripé.",
+   "photo": {
+    "file": "assets/photos/porto/serra-do-pilar.jpg",
+    "author": "Krzysztof Golik",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/?curid=123969783",
+    "date": "2020-02-23"
+   }
+  },
+  {
+   "id": "rabelos-gaia",
+   "name": "Barcos rabelos em Gaia",
+   "area": "Cais de Gaia",
+   "category": "Rio e pontes",
+   "lat": 41.137809,
+   "lon": -8.622633,
+   "heading": null,
+   "light": "Manhã",
+   "description": "Os barcos do vinho do Porto alinhados, com a cidade em fundo.",
+   "tip": "Baixa a câmara até perto da água para os mastros recortarem o céu.",
+   "photo": {
+    "file": "assets/photos/porto/rabelos-gaia.jpg",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/?curid=20085822",
+    "date": "2012-05-09"
+   }
+  },
+  {
+   "id": "rabelos-ponte",
+   "name": "Rabelos e a Ponte Luís I",
+   "area": "Cais de Gaia",
+   "category": "Rio e pontes",
+   "lat": 41.138233,
+   "lon": -8.611778,
+   "heading": 41,
+   "light": "Tarde",
+   "description": "O arco da ponte inteiro, com um rabelo à frente.",
+   "tip": "Os degraus do cais servem de primeiro plano.",
+   "photo": {
+    "file": "assets/photos/porto/rabelos-ponte.jpg",
+    "author": "Kent Wang",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/?curid=204251272",
+    "date": "2026-03-29"
+   }
+  },
+  {
+   "id": "ribeira-casas",
+   "name": "As casas da Ribeira",
+   "area": "Ribeira",
+   "category": "Ruas",
+   "lat": 41.140467,
+   "lon": -8.611846,
+   "heading": 21,
+   "light": "Meio do dia",
+   "description": "Fachadas estreitas de todas as cores por cima dos arcos do cais.",
+   "tip": "Afasta-te até à beira do cais para não inclinar as casas.",
+   "photo": {
+    "file": "assets/photos/porto/ribeira-casas.jpg",
+    "author": "Krzysztof Golik",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/?curid=88427202",
+    "date": "2020-02-23"
+   }
+  },
+  {
+   "id": "ribeira-amanhecer",
+   "name": "Ribeira vazia ao amanhecer",
+   "area": "Ribeira",
+   "category": "Ruas",
+   "lat": 41.140565,
+   "lon": -8.610942,
+   "heading": 276,
+   "light": "Nascer do sol",
+   "description": "O cais sem esplanadas nem multidão, só pedra e luz fria.",
+   "tip": "Só funciona cedo: uma hora depois já há gente.",
+   "photo": {
+    "file": "assets/photos/porto/ribeira-amanhecer.jpg",
+    "author": "Krzysztof Golik",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/?curid=88427196",
+    "date": "2020-02-22"
+   }
+  },
+  {
+   "id": "cais-da-estiva",
+   "name": "Cais da Estiva",
+   "area": "Ribeira",
+   "category": "Ruas",
+   "lat": 41.140223,
+   "lon": -8.614355,
+   "heading": 45,
+   "light": "Tarde",
+   "description": "A muralha e as casas a fugir em perspetiva, com um céu limpo por cima.",
+   "tip": "Encosta-te à muralha para acentuar as linhas.",
+   "photo": {
+    "file": "assets/photos/porto/cais-da-estiva.jpg",
+    "author": "Krzysztof Golik",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/?curid=88427193",
+    "date": "2020-02-23"
+   }
+  },
+  {
+   "id": "postigo-do-carvao",
+   "name": "Postigo do Carvão",
+   "area": "Ribeira",
+   "category": "Ruas",
+   "lat": 41.14035,
+   "lon": -8.613388,
+   "heading": 357,
+   "light": "Meio do dia",
+   "description": "A porta medieval que sobrou na muralha, com as escadas lá dentro.",
+   "tip": "Mede a luz pela pedra e deixa o interior cair no escuro.",
+   "photo": {
+    "file": "assets/photos/porto/postigo-do-carvao.jpg",
+    "author": "Krzysztof Golik",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/?curid=88427205",
+    "date": "2020-02-23"
+   }
+  },
+  {
+   "id": "praca-da-ribeira",
+   "name": "A casa amarela da Ribeira",
+   "area": "Ribeira",
+   "category": "Ruas",
+   "lat": 41.140436,
+   "lon": -8.612845,
+   "heading": 273,
+   "light": "Manhã",
+   "description": "Um prédio amarelo de arcos, a dar cor à praça ainda vazia.",
+   "tip": "Enquadra só a fachada e um pedaço de céu.",
+   "photo": {
+    "file": "assets/photos/porto/praca-da-ribeira.jpg",
+    "author": "Krzysztof Golik",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/?curid=88338437",
+    "date": "2020-02-22"
+   }
+  },
+  {
+   "id": "azulejos-ribeira",
+   "name": "Fachada de azulejo azul",
+   "area": "Ribeira",
+   "category": "Azulejos",
+   "lat": 41.141557,
+   "lon": -8.613198,
+   "heading": 155,
+   "light": "Luz difusa",
+   "description": "Uma fachada inteira de padrão azul e branco, com as janelas em grelha.",
+   "tip": "Mantém a câmara direita: qualquer inclinação nota-se no padrão.",
+   "photo": {
+    "file": "assets/photos/porto/azulejos-ribeira.jpg",
+    "author": "Krzysztof Golik",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/?curid=88339171",
+    "date": "2020-02-22"
+   }
+  },
+  {
+   "id": "rua-de-santana",
+   "name": "Rua de Sant'Ana",
+   "area": "Sé",
+   "category": "Ruas",
+   "lat": 41.142345,
+   "lon": -8.613005,
+   "heading": 317,
+   "light": "Luz difusa",
+   "description": "Uma viela apertada do bairro da Sé, com varandas de um lado e do outro.",
+   "tip": "Num dia nublado, a sombra deixa de ser problema. É zona de moradores: fotografa com discrição.",
+   "photo": {
+    "file": "assets/photos/porto/rua-de-santana.jpg",
+    "author": "Krzysztof Golik",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/?curid=88339158",
+    "date": "2020-02-22"
+   }
+  },
+  {
+   "id": "se-do-porto",
+   "name": "Sé do Porto",
+   "area": "Sé",
+   "category": "Arquitetura",
+   "lat": 41.142472,
+   "lon": -8.611861,
+   "heading": 54,
+   "light": "Antes do nascer do sol",
+   "description": "As torres da catedral e o terreiro vazio, com as luzes ainda acesas.",
+   "tip": "Na hora azul, a pedra e o céu ficam com o mesmo brilho.",
+   "photo": {
+    "file": "assets/photos/porto/se-do-porto.jpg",
+    "author": "Krzysztof Golik",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/?curid=123995828",
+    "date": "2020-02-22"
+   }
+  },
+  {
+   "id": "pelourinho",
+   "name": "Pelourinho do Terreiro da Sé",
+   "area": "Sé",
+   "category": "Arquitetura",
+   "lat": 41.142374,
+   "lon": -8.611967,
+   "heading": 345,
+   "light": "Nascer do sol",
+   "description": "A coluna torcida e a torre, recortadas num céu cor-de-rosa.",
+   "tip": "Baixa-te para separar a coluna dos telhados.",
+   "photo": {
+    "file": "assets/photos/porto/pelourinho.jpg",
+    "author": "Krzysztof Golik",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/?curid=88338443",
+    "date": "2020-02-22"
+   }
+  },
+  {
+   "id": "terreiro-da-se",
+   "name": "Telhados da Vitória vistos da Sé",
+   "area": "Sé",
+   "category": "Miradouros",
+   "lat": 41.142718,
+   "lon": -8.611594,
+   "heading": null,
+   "light": "Manhã",
+   "description": "O casario a subir a encosta até ao mosteiro e à igreja da Vitória.",
+   "tip": "Os dias de nuvens dão mais textura do que o sol forte.",
+   "photo": {
+    "file": "assets/photos/porto/terreiro-da-se.jpg",
+    "author": "Jakub Hałun",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/?curid=194185641",
+    "date": "2025-06-05"
+   }
+  },
+  {
+   "id": "muralha-fernandina",
+   "name": "Muralha Fernandina",
+   "area": "Batalha",
+   "category": "Arquitetura",
+   "lat": 41.142425,
+   "lon": -8.6097,
+   "heading": 11,
+   "light": "Meio do dia",
+   "description": "Uma torre da muralha do século XIV à beira da escarpa.",
+   "tip": "Procura o ângulo que esconde os prédios atrás da torre.",
+   "photo": {
+    "file": "assets/photos/porto/muralha-fernandina.jpg",
+    "author": "Krzysztof Golik",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/?curid=123987657",
+    "date": "2020-02-23"
+   }
+  },
+  {
+   "id": "funicular",
+   "name": "Túnel do Funicular dos Guindais",
+   "area": "Batalha",
+   "category": "Rio e pontes",
+   "lat": 41.142251,
+   "lon": -8.608701,
+   "heading": null,
+   "light": "Luz difusa",
+   "description": "Os carris a sair do túnel, com a cidade emoldurada pelo arco.",
+   "tip": "Fotografa de dentro da cabina, com a objetiva encostada ao vidro.",
+   "photo": {
+    "file": "assets/photos/porto/funicular.jpg",
+    "author": "Jakub Hałun",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/?curid=194203570",
+    "date": "2025-06-05"
+   }
+  },
+  {
+   "id": "sao-bento",
+   "name": "Átrio da Estação de São Bento",
+   "area": "Baixa",
+   "category": "Azulejos",
+   "lat": 41.145553,
+   "lon": -8.610672,
+   "heading": 129,
+   "light": "Qualquer hora",
+   "description": "Paredes cobertas de painéis de azulejo de Jorge Colaço, com o relógio ao centro.",
+   "tip": "Cedo há menos passageiros. Aponta ao eixo da janela.",
+   "photo": {
+    "file": "assets/photos/porto/sao-bento.jpg",
+    "author": "Kent Wang",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/?curid=204072704",
+    "date": "2026-03-29"
+   }
+  },
+  {
+   "id": "congregados",
+   "name": "Igreja dos Congregados",
+   "area": "Baixa",
+   "category": "Azulejos",
+   "lat": 41.14565,
+   "lon": -8.610913,
+   "heading": 8,
+   "light": "Meio do dia",
+   "description": "A fachada azul e branca mesmo ao lado da estação de São Bento.",
+   "tip": "Do outro lado da rua, espera pelo semáforo para teres a rua livre.",
+   "photo": {
+    "file": "assets/photos/porto/congregados.jpg",
+    "author": "Krzysztof Golik",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/?curid=88449200",
+    "date": "2020-02-23"
+   }
+  },
+  {
+   "id": "santo-ildefonso",
+   "name": "Igreja de Santo Ildefonso",
+   "area": "Batalha",
+   "category": "Azulejos",
+   "lat": 41.145926,
+   "lon": -8.60689,
+   "heading": 35,
+   "light": "Tarde",
+   "description": "Duas torres sineiras e milhares de azulejos ao cimo da escadaria.",
+   "tip": "A subida da rua deixa-te alinhar a igreja ao centro.",
+   "photo": {
+    "file": "assets/photos/porto/santo-ildefonso.jpg",
+    "author": "Krzysztof Golik",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/?curid=123948650",
+    "date": "2020-02-23"
+   }
+  },
+  {
+   "id": "majestic",
+   "name": "Fachada do Café Majestic",
+   "area": "Santa Catarina",
+   "category": "Arquitetura",
+   "lat": 41.147229,
+   "lon": -8.606763,
+   "heading": 99,
+   "light": "Tarde",
+   "description": "A entrada Arte Nova, cheia de curvas, espelhos e letras antigas.",
+   "tip": "Enquadra só o arco: a fila de gente fica de fora.",
+   "photo": {
+    "file": "assets/photos/porto/majestic.jpg",
+    "author": "Krzysztof Golik",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/?curid=88349204",
+    "date": "2020-02-23"
+   }
+  },
+  {
+   "id": "capela-das-almas",
+   "name": "Capela das Almas",
+   "area": "Santa Catarina",
+   "category": "Azulejos",
+   "lat": 41.149732,
+   "lon": -8.605647,
+   "heading": null,
+   "light": "Tarde",
+   "description": "A parede azul mais fotografada da cidade, cheia de cenas de santos.",
+   "tip": "Procura um painel só, em vez da capela toda.",
+   "photo": {
+    "file": "assets/photos/porto/capela-das-almas.jpg",
+    "author": "Krzysztof Golik",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/?curid=87559168",
+    "date": "2020-02-23"
+   }
+  },
+  {
+   "id": "camara-municipal",
+   "name": "Câmara Municipal",
+   "area": "Aliados",
+   "category": "Arquitetura",
+   "lat": 41.148933,
+   "lon": -8.610858,
+   "heading": null,
+   "light": "Meio do dia",
+   "description": "A torre da Câmara ao centro, com o espelho de água à frente.",
+   "tip": "Com a água parada, baixa a câmara e apanha o reflexo.",
+   "photo": {
+    "file": "assets/photos/porto/camara-municipal.jpg",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/?curid=20080758",
+    "date": "2012-05-09"
+   }
+  },
+  {
+   "id": "cabine-vermelha",
+   "name": "Cabine vermelha dos Aliados",
+   "area": "Aliados",
+   "category": "Ruas",
+   "lat": 41.146455,
+   "lon": -8.610995,
+   "heading": 0,
+   "light": "Meio do dia",
+   "description": "Uma cabine telefónica à inglesa, com a torre da Câmara ao longe.",
+   "tip": "Põe a cabine num terço e a torre no outro.",
+   "photo": {
+    "file": "assets/photos/porto/cabine-vermelha.jpg",
+    "author": "Krzysztof Golik",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/?curid=88464940",
+    "date": "2020-02-22"
+   }
+  },
+  {
+   "id": "torre-dos-clerigos",
+   "name": "A Sé vista da Torre dos Clérigos",
+   "area": "Clérigos",
+   "category": "Miradouros",
+   "lat": 41.145642,
+   "lon": -8.614564,
+   "heading": null,
+   "light": "Fim da tarde",
+   "description": "Um mar de telhados até à Sé, do alto da torre.",
+   "tip": "Sobe ao fim da tarde, com o sol por trás de ti. Confirma o horário antes.",
+   "photo": {
+    "file": "assets/photos/porto/torre-dos-clerigos.jpg",
+    "author": "Jakub Hałun",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/?curid=187982049",
+    "date": "2025-06-05"
+   }
+  },
+  {
+   "id": "lello",
+   "name": "Escadaria da Livraria Lello",
+   "area": "Clérigos",
+   "category": "Interiores",
+   "lat": 41.146855,
+   "lon": -8.614806,
+   "heading": null,
+   "light": "Qualquer hora",
+   "description": "A escada vermelha em curva, entre estantes de madeira até ao teto.",
+   "tip": "A primeira entrada do dia é a melhor hipótese de a apanhar vazia. É preciso bilhete.",
+   "photo": {
+    "file": "assets/photos/porto/lello.jpg",
+    "author": "WASD42",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/?curid=56317064",
+    "date": "2017-02-12"
+   }
+  },
+  {
+   "id": "igreja-do-carmo",
+   "name": "Igreja do Carmo",
+   "area": "Carmo",
+   "category": "Azulejos",
+   "lat": 41.147162,
+   "lon": -8.615999,
+   "heading": 300,
+   "light": "Manhã",
+   "description": "Duas igrejas quase coladas e uma parede lateral toda em azulejo.",
+   "tip": "Afasta-te até aos carris para caberem as duas igrejas.",
+   "photo": {
+    "file": "assets/photos/porto/igreja-do-carmo.jpg",
+    "author": "Krzysztof Golik",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/?curid=123968489",
+    "date": "2020-02-22"
+   }
+  },
+  {
+   "id": "eletrico",
+   "name": "Elétricos no Carmo",
+   "area": "Carmo",
+   "category": "Ruas",
+   "lat": 41.14683,
+   "lon": -8.6162,
+   "heading": null,
+   "light": "Meio do dia",
+   "description": "Os elétricos antigos param aqui, junto à igreja.",
+   "tip": "Usa uma velocidade lenta e segue o elétrico para arrastar o fundo.",
+   "photo": {
+    "file": "assets/photos/porto/eletrico.jpg",
+    "author": "Bene Riobó",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/?curid=69428660",
+    "date": "2018-01-17"
+   }
+  },
+  {
+   "id": "fonte-dos-leoes",
+   "name": "Fonte dos Leões",
+   "area": "Carmo",
+   "category": "Arquitetura",
+   "lat": 41.147033,
+   "lon": -8.615644,
+   "heading": 9,
+   "light": "Meio do dia",
+   "description": "Leões de bronze com asas e água, com as fachadas da praça atrás.",
+   "tip": "Aproxima-te com uma grande angular, ao nível da água.",
+   "photo": {
+    "file": "assets/photos/porto/fonte-dos-leoes.jpg",
+    "author": "Kent Wang",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/?curid=204251280",
+    "date": "2026-08-21"
+   }
+  },
+  {
+   "id": "reitoria",
+   "name": "Reitoria na hora azul",
+   "area": "Carmo",
+   "category": "Arquitetura",
+   "lat": 41.147035,
+   "lon": -8.615112,
+   "heading": 245,
+   "light": "Antes do nascer do sol",
+   "description": "O edifício da Universidade iluminado contra um céu azul-escuro.",
+   "tip": "A hora azul dura uns 20 minutos: monta o tripé antes.",
+   "photo": {
+    "file": "assets/photos/porto/reitoria.jpg",
+    "author": "Krzysztof Golik",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/?curid=88427208",
+    "date": "2020-02-22"
+   }
+  },
+  {
+   "id": "sao-francisco",
+   "name": "Igreja de São Francisco",
+   "area": "Ribeira",
+   "category": "Arquitetura",
+   "lat": 41.14064,
+   "lon": -8.61621,
+   "heading": 9,
+   "light": "Meio do dia",
+   "description": "A igreja gótica no cimo da escadaria, vista da rua.",
+   "tip": "Usa a escadaria como linha de entrada.",
+   "photo": {
+    "file": "assets/photos/porto/sao-francisco.jpg",
+    "author": "Krzysztof Golik",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/?curid=123965774",
+    "date": "2020-02-23"
+   }
+  },
+  {
+   "id": "palacio-da-bolsa",
+   "name": "Palácio da Bolsa",
+   "area": "Ribeira",
+   "category": "Arquitetura",
+   "lat": 41.141664,
+   "lon": -8.614756,
+   "heading": 245,
+   "light": "Manhã",
+   "description": "A fachada neoclássica atrás das palmeiras do jardim.",
+   "tip": "Do jardim do Infante tens espaço para o edifício inteiro.",
+   "photo": {
+    "file": "assets/photos/porto/palacio-da-bolsa.jpg",
+    "author": "Kent Wang",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/?curid=204138783",
+    "date": "2026-08-19"
+   }
+  },
+  {
+   "id": "rua-rocha-soares",
+   "name": "Calçada em Miragaia",
+   "area": "Miragaia",
+   "category": "Ruas",
+   "lat": 41.142145,
+   "lon": -8.617989,
+   "heading": 328,
+   "light": "Luz difusa",
+   "description": "Uma subida de pedra entre casas brancas, sem carros nem lojas.",
+   "tip": "A calçada molhada depois da chuva brilha com a luz do céu.",
+   "photo": {
+    "file": "assets/photos/porto/rua-rocha-soares.jpg",
+    "author": "Krzysztof Golik",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/?curid=88456695",
+    "date": "2020-02-23"
+   }
+  },
+  {
+   "id": "igreja-da-vitoria",
+   "name": "Igreja da Vitória na hora azul",
+   "area": "Vitória",
+   "category": "Arquitetura",
+   "lat": 41.142471,
+   "lon": -8.615203,
+   "heading": 345,
+   "light": "Antes do nascer do sol",
+   "description": "A torre iluminada por cima das casas ainda à sombra.",
+   "tip": "Usa uma teleobjetiva e expõe para a torre.",
+   "photo": {
+    "file": "assets/photos/porto/igreja-da-vitoria.jpg",
+    "author": "Krzysztof Golik",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/?curid=88456712",
+    "date": "2020-02-23"
+   }
+  },
+  {
+   "id": "miradouro-da-vitoria",
+   "name": "Miradouro da Vitória",
+   "area": "Vitória",
+   "category": "Miradouros",
+   "lat": 41.142908,
+   "lon": -8.616084,
+   "heading": null,
+   "light": "Fim da tarde",
+   "description": "A Sé e o Paço Episcopal por cima dos telhados.",
+   "tip": "O sol da tarde bate de frente na Sé.",
+   "photo": {
+    "file": "assets/photos/porto/miradouro-da-vitoria.jpg",
+    "author": "Aleksandr Zykov from Russia",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/?curid=98891951",
+    "date": "2019-11-25"
+   }
+  },
+  {
+   "id": "misericordia",
+   "name": "Igreja da Misericórdia",
+   "area": "Rua das Flores",
+   "category": "Ruas",
+   "lat": 41.143254,
+   "lon": -8.614653,
+   "heading": 15,
+   "light": "Meio do dia",
+   "description": "A fachada barroca entre as casas coloridas da Rua das Flores.",
+   "tip": "A rua é estreita: fotografa na vertical.",
+   "photo": {
+    "file": "assets/photos/porto/misericordia.jpg",
+    "author": "Krzysztof Golik",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/?curid=88476375",
+    "date": "2020-02-23"
+   }
+  },
+  {
+   "id": "palacio-de-cristal",
+   "name": "O Douro do Palácio de Cristal",
+   "area": "Massarelos",
+   "category": "Miradouros",
+   "lat": 41.14552,
+   "lon": -8.62827,
+   "heading": null,
+   "light": "Fim da tarde",
+   "description": "O rio a caminho do mar e a Ponte da Arrábida, entre as árvores do jardim.",
+   "tip": "Ao fim da tarde o sol fica de frente: aproveita o contraluz.",
+   "photo": {
+    "file": "assets/photos/porto/palacio-de-cristal.jpg",
+    "author": "John Samuel",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/?curid=81739172",
+    "date": "2016-09-18"
+   }
+  },
+  {
+   "id": "ponte-da-arrabida",
+   "name": "Ponte da Arrábida",
+   "area": "Lordelo",
+   "category": "Rio e pontes",
+   "lat": 41.147939,
+   "lon": -8.642708,
+   "heading": 123,
+   "light": "Fim da tarde",
+   "description": "O grande arco de betão visto da marginal.",
+   "tip": "Do lado do mar, o sol baixo ilumina o arco por inteiro.",
+   "photo": {
+    "file": "assets/photos/porto/ponte-da-arrabida.jpg",
+    "author": "Kent Wang",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/?curid=204251269",
+    "date": "2026-03-29"
+   }
+  },
+  {
+   "id": "casa-da-musica",
+   "name": "Casa da Música",
+   "area": "Boavista",
+   "category": "Arquitetura",
+   "lat": 41.158178,
+   "lon": -8.630192,
+   "heading": 339,
+   "light": "Meio do dia",
+   "description": "O bloco branco de Rem Koolhaas pousado na praça ondulada.",
+   "tip": "As ondas do chão dão uma boa base à imagem.",
+   "photo": {
+    "file": "assets/photos/porto/casa-da-musica.jpg",
+    "author": "Kent Wang",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/?curid=204039325",
+    "date": "2026-08-22"
+   }
+  },
+  {
+   "id": "casa-da-musica-vip",
+   "name": "Sala VIP da Casa da Música",
+   "area": "Boavista",
+   "category": "Interiores",
+   "lat": 41.159008,
+   "lon": -8.630892,
+   "heading": 253,
+   "light": "Qualquer hora",
+   "description": "Azulejos antigos reinventados numa sala de paredes tortas.",
+   "tip": "Só se entra em visita guiada.",
+   "photo": {
+    "file": "assets/photos/porto/casa-da-musica-vip.jpg",
+    "author": "Kent Wang",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/?curid=204039291",
+    "date": "2026-08-20"
+   }
+  },
+  {
+   "id": "serralves",
+   "name": "Jardins de Serralves",
+   "area": "Serralves",
+   "category": "Arquitetura",
+   "lat": 41.158342,
+   "lon": -8.656817,
+   "heading": 17,
+   "light": "Meio do dia",
+   "description": "A casa cor-de-rosa ao fundo de um eixo de água e sebes.",
+   "tip": "Centra a fonte e a casa: aqui a simetria é tudo.",
+   "photo": {
+    "file": "assets/photos/porto/serralves.jpg",
+    "author": "Kent Wang",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/?curid=204072732",
+    "date": "2026-03-31"
+   }
+  },
+  {
+   "id": "pergola-da-foz",
+   "name": "Pérgola da Foz",
+   "area": "Foz",
+   "category": "Mar",
+   "lat": 41.156952,
+   "lon": -8.682063,
+   "heading": null,
+   "light": "Pôr do sol",
+   "description": "A colunata sobre o mar, com a luz a passar entre as colunas.",
+   "tip": "As sombras compridas aparecem na última hora de sol.",
+   "photo": {
+    "file": "assets/photos/porto/pergola-da-foz.jpg",
+    "author": "miketnorton",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/?curid=126316433",
+    "date": "2015-09-28"
+   }
+  },
+  {
+   "id": "farol-de-felgueiras",
+   "name": "Farol de Felgueiras",
+   "area": "Foz",
+   "category": "Mar",
+   "lat": 41.147427,
+   "lon": -8.675251,
+   "heading": null,
+   "light": "Pôr do sol",
+   "description": "O farol em silhueta no fim do molhe, com o sol a cair no mar.",
+   "tip": "Com mar forte, não vás para o molhe: as ondas passam por cima.",
+   "photo": {
+    "file": "assets/photos/porto/farol-de-felgueiras.jpg",
+    "author": "Francisco Restivo from Porto, Portugal",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/?curid=24743404",
+    "date": "2009"
+   }
+  },
+  {
+   "id": "forte-sao-joao",
+   "name": "Forte de São João da Foz",
+   "area": "Foz",
+   "category": "Arquitetura",
+   "lat": 41.148269,
+   "lon": -8.674664,
+   "heading": 358,
+   "light": "Meio do dia",
+   "description": "As muralhas do forte por cima do relvado, à entrada do rio.",
+   "tip": "Põe a bandeira contra o céu limpo.",
+   "photo": {
+    "file": "assets/photos/porto/forte-sao-joao.jpg",
+    "author": "Krzysztof Golik",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/?curid=123947056",
+    "date": "2020-02-22"
+   }
+  },
+  {
+   "id": "castelo-do-queijo",
+   "name": "Castelo do Queijo",
+   "area": "Foz",
+   "category": "Mar",
+   "lat": 41.168014,
+   "lon": -8.690244,
+   "heading": 16,
+   "light": "Fim da tarde",
+   "description": "O pequeno forte em cima das rochas da praia.",
+   "tip": "Na maré baixa podes fotografar a partir da areia.",
+   "photo": {
+    "file": "assets/photos/porto/castelo-do-queijo.jpg",
+    "author": "Krzysztof Golik",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/?curid=123945593",
+    "date": "2020-02-22"
+   }
+  },
+  {
+   "id": "rochas-do-queijo",
+   "name": "Rochas junto ao Castelo do Queijo",
+   "area": "Foz",
+   "category": "Mar",
+   "lat": 41.166943,
+   "lon": -8.690426,
+   "heading": null,
+   "light": "Depois do pôr do sol",
+   "description": "O mar transformado em névoa entre as rochas.",
+   "tip": "Tripé e vários segundos de exposição. Cuidado com as ondas.",
+   "photo": {
+    "file": "assets/photos/porto/rochas-do-queijo.jpg",
+    "author": "Krzysztof Golik",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/?curid=88504957",
+    "date": "2020-02-22"
+   }
+  },
+  {
+   "id": "escultura-aberta",
+   "name": "Escultura Aberta, de Álvaro Siza",
+   "area": "Leça do Balio",
+   "category": "Arquitetura",
+   "lat": 41.210136,
+   "lon": -8.622614,
+   "heading": 33,
+   "light": "Tarde",
+   "description": "Volumes brancos e sombras duras, junto ao Mosteiro de Leça do Balio.",
+   "tip": "O céu azul-escuro faz sobressair o branco.",
+   "photo": {
+    "file": "assets/photos/porto/escultura-aberta.jpg",
+    "author": "Kent Wang",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/?curid=203706210",
+    "date": "2026-08-21"
+   }
+  },
+  {
+   "id": "casa-barbot",
+   "name": "Casa Barbot",
+   "area": "Gaia",
+   "category": "Arquitetura",
+   "lat": 41.133325,
+   "lon": -8.607392,
+   "heading": 195,
+   "light": "Luz difusa",
+   "description": "Uma casa Arte Nova cheia de curvas, no meio da avenida.",
+   "tip": "Fotografa da esquina para apanhares duas fachadas.",
+   "photo": {
+    "file": "assets/photos/porto/casa-barbot.jpg",
+    "author": "Kent Wang",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/?curid=204380612",
+    "date": "2026-08-20"
+   }
+  }
+ ]
+}
