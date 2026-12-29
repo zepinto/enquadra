@@ -1,12 +1,12 @@
 flutter_launcher_icons:
   image_path: tool/icon.png
   android: true
-  adaptive_icon_background: "#1D4E9C"
+  adaptive_icon_background: "#15222E"
   adaptive_icon_foreground: tool/icon_fg.png
   adaptive_icon_foreground_inset: 0
   ios: true
   remove_alpha_ios: true
   web:
     generate: true
-    background_color: "#1D4E9C"
-    theme_color: "#1D4E9C"
+    background_color: "#15222E"
+    theme_color: "#15222E"

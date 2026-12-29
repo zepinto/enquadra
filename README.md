@@ -6,7 +6,7 @@ Mapa de sítios para fotografar, cidade a cidade. Começa pelo Porto, com 51 sí
 - **Versão web** (também para iPhone): https://zepinto.github.io/enquadra/app/
 
 Cada ponto é o sítio **de onde** a foto foi tirada, segundo as coordenadas publicadas pelo autor, e não o
-sítio do monumento. O cone mostra para onde a câmara apontava, quando isso ficou registado. A ficha de cada
+sítio do monumento. A linha mostra para onde a câmara apontava, quando isso ficou registado; no sítio escolhido, outra linha, amarela, aponta para o sol. A ficha de cada
 sítio diz a melhor luz, onde está o sol agora em relação à câmara e as horas do nascer e do pôr do sol.
 
 Feito em Flutter, para Android, iPhone e web. As fotos e os textos funcionam sem rede; o mapa precisa de internet.

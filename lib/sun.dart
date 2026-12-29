@@ -50,3 +50,21 @@ String lightNow(DateTime time, LatLng at, double? heading) {
           : 'sol de lado';
   return golden.isEmpty ? side[0].toUpperCase() + side.substring(1) : golden + side;
 }
+
+/// Whether the best light of a spot (its `light` in the city file) is on now.
+bool goodLightNow(String light, DateTime time, LatLng at) {
+  final (altitude: a, azimuth: z) = sunAt(time, at);
+  final morning = z < 180;
+  return switch (light) {
+    'Antes do nascer do sol' => morning && a >= -8 && a < 0,
+    'Nascer do sol' => morning && a >= -1 && a < 8,
+    'Manhã' => a >= 5 && z < 150,
+    'Manhã a meio do dia' => a >= 8 && z < 200,
+    'Meio do dia' => a > 0 && z >= 150 && z <= 210,
+    'Tarde' => a >= 8 && z > 190,
+    'Fim da tarde' => !morning && a >= 3 && a < 20,
+    'Pôr do sol' => !morning && a >= -1 && a < 8,
+    'Depois do pôr do sol' => !morning && a >= -10 && a < 0,
+    _ => a > 0,
+  };
+}

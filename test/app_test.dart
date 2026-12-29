@@ -1,16 +1,33 @@
 import 'dart:io';
 
+import 'package:enquadra/list_view.dart';
 import 'package:enquadra/main.dart';
 import 'package:enquadra/models.dart';
 import 'package:enquadra/store.dart';
 import 'package:enquadra/sun.dart';
-import 'package:flutter/material.dart';
+import 'package:enquadra/theme.dart';
+import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:latlong2/latlong.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
+
+  // The real fonts, so that overflows are the ones a phone would have.
+  setUpAll(() async {
+    for (final (family, files) in [
+      ('Barlow', ['Barlow-Regular', 'Barlow-Medium']),
+      ('Barlow Semi Condensed', ['BarlowSemiCondensed-SemiBold']),
+    ]) {
+      final loader = FontLoader(family);
+      for (final f in files) {
+        loader.addFont(rootBundle.load('assets/fonts/$f.ttf'));
+      }
+      await loader.load();
+    }
+  });
+
   const porto = LatLng(41.15, -8.61);
 
   test('every city file is complete', () async {
@@ -19,7 +36,8 @@ void main() {
       expect({for (final s in city.spots) s.id}.length, city.spots.length);
       for (final s in city.spots) {
         expect(File(s.photo.file).existsSync(), isTrue, reason: s.id);
-        expect(categoryIcons, contains(s.category), reason: s.id);
+        expect(categories, contains(s.category), reason: s.id);
+        expect(lightGroups.values.expand((l) => l), contains(s.light), reason: s.id);
         expect(const Distance().as(LengthUnit.Kilometer, city.center, s.position), lessThan(15),
             reason: s.id);
         expect(s.photo.author, isNotEmpty, reason: s.id);
@@ -47,23 +65,40 @@ void main() {
     expect(lightNow(DateTime.utc(2026, 6, 21, 1), porto, 90), 'É noite');
   });
 
-  testWidgets('filter, open a spot and save it', (tester) async {
-    tester.view.physicalSize = const Size(360, 740);
-    tester.view.devicePixelRatio = 1;
-    addTearDown(tester.view.reset);
-    SharedPreferences.setMockInitialValues({});
-    final city = (await tester.runAsync(() => City.load(cityFiles.first)))!;
-    final store = Store(await SharedPreferences.getInstance());
-    await tester.pumpWidget(EnquadraApp(city: city, store: store));
-    await tester.pump();
-    await tester.tap(find.text('Miradouros'));
-    await tester.pumpAndSettle();
-    final first = city.spots.firstWhere((s) => s.category == 'Miradouros');
-    await tester.tap(find.text(first.name));
-    await tester.pumpAndSettle();
-    expect(find.text(first.description), findsOneWidget);
-    await tester.tap(find.byTooltip('Guardar'));
-    await tester.pumpAndSettle();
-    expect(store.saved, {first.id});
-  });
+  for (final (size, scale) in [(const Size(360, 640), 1.0), (const Size(360, 640), 1.6), (const Size(412, 915), 1.3)]) {
+    testWidgets('filter, open, save and list at $size, text x$scale', (tester) async {
+      tester.view.physicalSize = size;
+      tester.view.devicePixelRatio = 1;
+      tester.platformDispatcher.textScaleFactorTestValue = scale;
+      addTearDown(tester.view.reset);
+      addTearDown(tester.platformDispatcher.clearAllTestValues);
+      SharedPreferences.setMockInitialValues({});
+      final city = (await tester.runAsync(() => City.load(cityFiles.first)))!;
+      final store = Store(await SharedPreferences.getInstance());
+      await tester.pumpWidget(EnquadraApp(city: city, store: store));
+      await tester.pumpAndSettle();
+
+      await tester.tap(find.text('Tudo'));
+      await tester.pumpAndSettle();
+      expect(find.text('Para guardar um sítio, abre-o e toca em Guardar.'), findsOneWidget);
+      await tester.ensureVisible(find.text('Azulejos'));
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('Azulejos'));
+      await tester.pumpAndSettle();
+      final tiles = [for (final s in city.spots) if (s.category == 'Azulejos') s];
+
+      await tester.tap(find.text(tiles.first.name));
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('Guardar'));
+      await tester.pumpAndSettle();
+      expect(store.saved, {tiles.first.id});
+      await tester.tap(find.byType(BackArrow));
+      await tester.pumpAndSettle();
+
+      await tester.tap(find.text('Lista'));
+      await tester.pumpAndSettle();
+      expect(find.text('Mapa'), findsOneWidget);
+      expect(find.byType(GroupHeading), findsWidgets);
+    });
+  }
 }

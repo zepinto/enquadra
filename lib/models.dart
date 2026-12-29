@@ -1,6 +1,5 @@
 import 'dart:convert';
 
-import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:latlong2/latlong.dart';
 
@@ -8,14 +7,24 @@ import 'package:latlong2/latlong.dart';
 /// (and its photos in assets/photos), listed here.
 const cityFiles = ['assets/cities/porto.json'];
 
-const categoryIcons = <String, IconData>{
-  'Miradouros': Icons.landscape_outlined,
-  'Rio e pontes': Icons.directions_boat_outlined,
-  'Azulejos': Icons.grid_view_outlined,
-  'Arquitetura': Icons.account_balance_outlined,
-  'Ruas': Icons.signpost_outlined,
-  'Interiores': Icons.meeting_room_outlined,
-  'Mar': Icons.waves_outlined,
+const categories = [
+  'Miradouros',
+  'Rio e pontes',
+  'Azulejos',
+  'Arquitetura',
+  'Ruas',
+  'Interiores',
+  'Mar',
+];
+
+/// Times of day the list is grouped by, and the `light` values in each.
+const lightGroups = <String, List<String>>{
+  'Ao nascer do sol': ['Antes do nascer do sol', 'Nascer do sol'],
+  'De manhã': ['Manhã', 'Manhã a meio do dia'],
+  'A meio do dia': ['Meio do dia'],
+  'À tarde': ['Tarde', 'Fim da tarde'],
+  'Ao pôr do sol': ['Pôr do sol', 'Depois do pôr do sol'],
+  'A qualquer hora': ['Qualquer hora', 'Luz difusa'],
 };
 
 class Photo {
@@ -25,9 +34,13 @@ class Photo {
         license = j['license'],
         licenseUrl = j['licenseUrl'],
         source = j['source'],
-        date = j['date'];
+        date = j['date'],
+        ratio = (j['ratio'] as num? ?? 1.5).toDouble();
 
   final String file, author, license, licenseUrl, source, date;
+
+  /// Width over height.
+  final double ratio;
 }
 
 /// A place to stand with a camera: where the photo was taken from, not where
@@ -65,9 +78,6 @@ class City {
   final LatLng center;
   final double zoom;
   final List<Spot> spots;
-
-  List<String> get categories =>
-      [for (final c in categoryIcons.keys) if (spots.any((s) => s.category == c)) c];
 
   static Future<City> load(String file) async =>
       City.fromJson(jsonDecode(await rootBundle.loadString(file)));
