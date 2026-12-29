@@ -40,6 +40,8 @@ void main() {
         expect(lightGroups.values.expand((l) => l), contains(s.light), reason: s.id);
         expect(const Distance().as(LengthUnit.Kilometer, city.center, s.position), lessThan(15),
             reason: s.id);
+        expect(s.heading ?? 0, inInclusiveRange(0, 360), reason: s.id);
+        expect(s.headingDeduced && s.heading == null, isFalse, reason: s.id);
         expect(s.photo.author, isNotEmpty, reason: s.id);
         expect(s.photo.licenseUrl, startsWith('http'), reason: s.id);
       }

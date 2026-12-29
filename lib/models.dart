@@ -53,6 +53,7 @@ class Spot {
         category = j['category'],
         position = LatLng(j['lat'], j['lon']),
         heading = (j['heading'] as num?)?.toDouble(),
+        headingDeduced = j['headingDeduced'] ?? false,
         light = j['light'],
         description = j['description'],
         tip = j['tip'],
@@ -63,6 +64,10 @@ class Spot {
 
   /// Where the camera pointed, degrees from north; null when not recorded.
   final double? heading;
+
+  /// Whether [heading] was worked out from landmarks in the photo instead of
+  /// recorded by its author.
+  final bool headingDeduced;
   final Photo photo;
 }
 

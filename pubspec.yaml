@@ -2,7 +2,7 @@ name: enquadra
 description: "Mapa de sítios para fotografar, cidade a cidade"
 publish_to: 'none' # Remove this line if you wish to publish to pub.dev
 
-version: 0.1.0+1
+version: 0.1.1+2
 
 environment:
   sdk: ^3.13.5

@@ -9,6 +9,10 @@ Cada ponto é o sítio **de onde** a foto foi tirada, segundo as coordenadas pub
 sítio do monumento. A linha mostra para onde a câmara apontava, quando isso ficou registado; no sítio escolhido, outra linha, amarela, aponta para o sol. A ficha de cada
 sítio diz a melhor luz, onde está o sol agora em relação à câmara e as horas do nascer e do pôr do sol.
 
+A direção da câmara é a que o autor publicou. Em dez sítios sem esse dado foi deduzida, comparando os monumentos
+visíveis na foto com as posições deles no OpenStreetMap (`headingDeduced` no ficheiro da cidade). A longitude da
+foto `rabelos-gaia` foi corrigida de -8.6226 para -8.6126: a publicada não corresponde ao que se vê na foto.
+
 Feito em Flutter, para Android, iPhone e web. As fotos e os textos funcionam sem rede; o mapa precisa de internet.
 
 ## Compilar

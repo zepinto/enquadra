@@ -225,7 +225,12 @@ class _Facts extends StatelessWidget {
     return Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
       for (final (start, rest) in [
         if (h != null)
-          ('Olha para ${compassName(h)}', ' (${h.round()}°).')
+          (
+            'Olha para ${compassName(h)}',
+            spot.headingDeduced
+                ? ' (cerca de ${(h / 5).round() * 5 % 360}°, deduzido da foto).'
+                : ' (${h.round()}°).'
+          )
         else
           ('A direção', ' não ficou registada.'),
         ('Melhor luz:', ' ${spot.light.toLowerCase()}.'),
